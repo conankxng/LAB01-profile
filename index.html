@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web Profile ของ อนุพงค์ พลจันทึก (เนส)">
+    <title>Anupong Phonjanthuek | Profile</title>
+    
+    <!-- Google Fonts: Prompt สำหรับภาษาไทยที่ดูทันสมัย -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Galaxy Canvas Background -->
+    <canvas id="galaxyCanvas"></canvas>
+
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round">
+                <span class="icon light-icon">☀️</span>
+                <span class="icon dark-icon">🌙</span>
+            </div>
+        </label>
+    </div>
+
+    <main class="profile-container">
+        <div class="profile-card">
+            <!-- Glass effect decorative elements -->
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            
+            <div class="card-content">
+                <div class="profile-image-container">
+                    <!-- ให้ผู้ใช้นำรูปมาใส่แทน URL นี้ -->
+                    <img src="/profile/64232.jpg" alt="Profile Picture" class="profile-image" id="profile-img">
+                </div>
+                
+                <div class="profile-info">
+                    <h1 class="name">อนุพงค์ พลจันทึก</h1>
+                    <p class="role">เทคโนโลยีดิจิทัลเพื่อธุรกิจ</p>
+                    
+                    <div class="divider"></div>
+                    
+                    <div class="bio-section">
+                        <p class="bio">"สวัสดีครับผมชื่อเนส อายุ 19 ปี อยู่มหาลัยศิลปากร"</p>
+                    </div>
+
+                    <div class="details">
+                        <div class="detail-item">
+                            <span class="icon-label">🎓</span>
+                            <div>
+                                <span class="label">รหัสนักศึกษา</span>
+                                <span class="value">681310024</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon-label">⭐</span>
+                            <div>
+                                <span class="label">GPA</span>
+                                <span class="value highlight">3.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
